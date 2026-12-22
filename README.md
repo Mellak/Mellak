@@ -19,7 +19,7 @@ PhD on deep learning for PET reconstruction and data correction ([thesis](https:
 
 | Project | Topic | Paper | Code |
 | --- | --- | --- | --- |
-| `continuous-3d-latent-diffusion` | Continuous 3D latent diffusion for CT/MRI generation and reconstruction | [Preprint (under review)](https://mellak.github.io/assets/pdf/continuous_3d_latent_diffusion.pdf) | [Code](https://github.com/Mellak/continuous-3d-latent-diffusion) |
+| `continuous-3d-latent-diffusion` | Continuous 3D latent diffusion for CT/MRI generation and reconstruction | [Comput. Med. Imaging Graph. 2027](https://doi.org/10.1016/j.compmedimag.2026.102844) | [Code](https://github.com/Mellak/continuous-3d-latent-diffusion) |
 | `ddconv-prc` | Dual-input dynamic convolution for positron range correction | [IEEE TRPMS 2025](https://doi.org/10.1109/TRPMS.2025.3647264) · [arXiv](https://arxiv.org/abs/2503.00587) | [Code](https://github.com/Mellak/ddconv-prc) |
 | `Direct-Three-Gamma-PET` | Direct three-gamma PET image reconstruction | [IEEE TRPMS 2025](https://doi.org/10.1109/TRPMS.2025.3577810) · [arXiv](https://arxiv.org/abs/2407.18337) | [Code](https://github.com/Mellak/Direct-Three-Gamma-PET) |
 | `Particles_Tracking_GAN` | GAN-based fast simulation of F-18 positron paths | [ISBI 2024](https://doi.org/10.1109/ISBI56570.2024.10635834) · [arXiv](https://arxiv.org/abs/2403.06307) | [Code](https://github.com/Mellak/Particles_Tracking_GAN) |
